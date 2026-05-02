@@ -6,7 +6,7 @@
 /*   By: embostan <embostan@student.42kocaeli.co    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/28 17:09:57 by embostan          #+#    #+#             */
-/*   Updated: 2026/05/02 15:51:44 by embostan         ###   ########.fr       */
+/*   Updated: 2026/05/02 18:12:38 by embostan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -72,6 +72,8 @@ char	*ft_slider(char *turn)
 	if (!start)
 		return (ft_freeman(turn));
 	start++;
+	if (!*start)
+		return (ft_freeman(turn));
 	new = malloc(ft_strlen(start) + 1);
 	if (!new)
 		return (ft_freeman(new));
