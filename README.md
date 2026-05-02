@@ -14,6 +14,8 @@
 
 ## Instructions / Talimatlar
 
+### Usage / Kullanım
+
 ```c
 #include "get_next_line.h"
 
