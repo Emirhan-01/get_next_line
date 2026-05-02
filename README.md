@@ -68,7 +68,7 @@ Implementasyon dört temel fonksiyon üzerine kuruludur:
 | Empty file | Returns `NULL` immediately |
 | File with no trailing `\n` | Last line is returned correctly |
 | `BUFFER_SIZE = 1` | Reads byte by byte, functions correctly |
-| `BUFFER_SIZE = 1000` | Reads in large chunks, functions correctly |
+| `BUFFER_SIZE = 10000000` | Reads in large chunks, functions correctly |
 | Very long line | Handled via dynamic buffer growth |
 
 ## Edge Case'ler
@@ -78,7 +78,7 @@ Implementasyon dört temel fonksiyon üzerine kuruludur:
 | Boş dosya | Doğrudan `NULL` döner |
 | Sonu `\n` olmayan dosya | Son satır doğru şekilde döner |
 | `BUFFER_SIZE = 1` | Byte byte okur, doğru çalışır |
-| `BUFFER_SIZE = 1000` | Büyük parçalarla okur, doğru çalışır |
+| `BUFFER_SIZE = 10000000` | Büyük parçalarla okur, doğru çalışır |
 | Çok uzun satır | Dinamik tampon büyümesiyle yönetilir |
 
 ---
