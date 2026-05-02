@@ -6,7 +6,7 @@
 /*   By: embostan <embostan@student.42kocaeli.co    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/28 17:10:14 by embostan          #+#    #+#             */
-/*   Updated: 2026/05/02 22:33:44 by embostan         ###   ########.fr       */
+/*   Updated: 2026/05/02 22:51:43 by embostan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -23,14 +23,14 @@ size_t	ft_strlen(char *str)
 	size_t	i;
 
 	i = 0;
-	while(str[i] != '\0')
+	while (str[i] != '\0')
 		i++;
 	return (i);
 }
 
 char	*ft_strchr(char *s, char x)
 {
-	if(!s)
+	if (!s)
 		return (NULL);
 	while (*s != '\0')
 	{
@@ -52,7 +52,7 @@ char	*ft_str_join_free(char *s1, char *s2)
 	{
 		s1 = malloc(1);
 		if (!s1)
-			return(NULL);
+			return (NULL);
 		s1[0] = '\0';
 	}
 	if (!s1 || !s2)
@@ -61,7 +61,7 @@ char	*ft_str_join_free(char *s1, char *s2)
 	if (!buff)
 		return (NULL);
 	tmp = s1;
-	while(*s1)
+	while (*s1)
 		buff[i++] = *s1++;
 	while (*s2)
 		buff[i++] = *s2++;

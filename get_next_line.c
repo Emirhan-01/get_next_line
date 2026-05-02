@@ -6,7 +6,7 @@
 /*   By: embostan <embostan@student.42kocaeli.co    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/28 17:09:57 by embostan          #+#    #+#             */
-/*   Updated: 2026/05/02 22:35:28 by embostan         ###   ########.fr       */
+/*   Updated: 2026/05/02 22:50:33 by embostan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -95,7 +95,7 @@ char	*get_next_line(int fd)
 
 	if (fd < 0 || BUFFER_SIZE <= 0)
 		return (NULL);
-	turn = ft_reader(fd ,turn);
+	turn = ft_reader(fd, turn);
 	if (!turn)
 		return (NULL);
 	line = ft_line(turn);
