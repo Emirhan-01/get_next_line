@@ -6,15 +6,15 @@
 /*   By: embostan <embostan@student.42kocaeli.co    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/28 17:10:14 by embostan          #+#    #+#             */
-/*   Updated: 2026/05/02 05:39:50 by embostan         ###   ########.fr       */
+/*   Updated: 2026/05/02 22:33:44 by embostan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "get_next_line.h"
 
-char	*ft_freeman(char *data)
+char	*ft_freeman(char *data_1)
 {
-	free(data);
+	free(data_1);
 	return (NULL);
 }
 
@@ -69,4 +69,3 @@ char	*ft_str_join_free(char *s1, char *s2)
 	free(tmp);
 	return (buff);
 }
-

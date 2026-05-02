@@ -6,14 +6,14 @@
 /*   By: embostan <embostan@student.42kocaeli.co    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/28 17:09:57 by embostan          #+#    #+#             */
-/*   Updated: 2026/05/02 18:12:38 by embostan         ###   ########.fr       */
+/*   Updated: 2026/05/02 22:35:28 by embostan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "get_next_line.h"
 #include <unistd.h>
 
-char	*ft_reader(int fd, char *turn)
+static char	*ft_reader(int fd, char *turn)
 {
 	char	*buff;
 	ssize_t	byte_size;
@@ -37,7 +37,7 @@ char	*ft_reader(int fd, char *turn)
 	return (turn);
 }
 
-char	*ft_line(char *turn)
+static char	*ft_line(char *turn)
 {
 	char	*line;
 	size_t	i;
@@ -62,7 +62,7 @@ char	*ft_line(char *turn)
 	return (line);
 }
 
-char	*ft_slider(char *turn)
+static char	*ft_slider(char *turn)
 {
 	char	*new;
 	char	*start;
@@ -88,14 +88,13 @@ char	*ft_slider(char *turn)
 	return (new);
 }
 
-
 char	*get_next_line(int fd)
 {
 	static char	*turn;
 	char		*line;
 
 	if (fd < 0 || BUFFER_SIZE <= 0)
-		return(NULL);
+		return (NULL);
 	turn = ft_reader(fd ,turn);
 	if (!turn)
 		return (NULL);

@@ -1,4 +1,4 @@
-This project has been created as part of the 42 curriculum by embostan
+*This project has been created as part of the 42 curriculum by embostan*
 
 # get_next_line
 
@@ -12,7 +12,7 @@ This project has been created as part of the 42 curriculum by embostan
 
 ---
 
-## Usage / Kullanım
+## Instructions / Talimatlar
 
 ```c
 #include "get_next_line.h"
@@ -31,8 +31,13 @@ close(fd);
 ### Compilation / Derleme
 
 ```bash
-make
-cc -D BUFFER_SIZE=42 main.c get_next_line.a
+cc -Wall -Wextra -Werror -D BUFFER_SIZE=42 main.c get_next_line.a -o gnl
+```
+
+### Execution / Çalıştırma
+
+```bash
+./gnl
 ```
 
 ---
