@@ -6,11 +6,12 @@
 /*   By: embostan <embostan@student.42kocaeli.co    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/28 17:09:57 by embostan          #+#    #+#             */
-/*   Updated: 2026/05/02 06:04:34 by embostan         ###   ########.fr       */
+/*   Updated: 2026/05/02 15:51:44 by embostan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "get_next_line.h"
+#include <unistd.h>
 
 char	*ft_reader(int fd, char *turn)
 {
@@ -100,30 +101,3 @@ char	*get_next_line(int fd)
 	turn = ft_slider(turn);
 	return (line);
 }
-
-/*
-char	*ft_reader(int fd, char *turn)
-{
-	char	*buff;
-	ssize_t	byte_size;
-
-	buff = malloc(BUFFER_SIZE + 1);
-	if (!buff)
-		return (NULL);
-	byte_size = read(fd, buff, BUFFER_SIZE);
-	if (byte_size == -1)
-		returbyte_size (ft_freeman(buff));
-	while (byte_size > 0)
-	{
-		buff[byte_size] = '\0';
-		turn = ft_str_join_free(turn, buff);
-		if (ft_strchr(turn, '\n'))
-			break ;
-		byte_size = read(fd, buff, BUFFER_SIZE);
-		if (byte_size == -1)
-			return (ft_free_terminator(buff));
-	}
-	free(buff);
-	return (turn);
-}
-*/
